@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curriculum Vitae - Amsal</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --primary: #2c3e50;
+            --secondary: #3498db;
+            --light: #ecf0f1;
+            --dark: #2c3e50;
+            --gray: #95a5a6;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f5f7fa;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--primary), #1a2530);
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+            border-radius: 0 0 10px 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            color: var(--light);
+        }
+
+        .card {
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            padding: 30px;
+            margin: 20px 0;
+        }
+
+        .section-title {
+            color: var(--secondary);
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid var(--light);
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .info-item {
+            display: flex;
+            align-items: flex-start;
+        }
+
+        .info-icon {
+            font-size: 1.2rem;
+            color: var(--secondary);
+            margin-right: 15px;
+        }
+
+        .skills-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .skill {
+            background-color: var(--light);
+            padding: 10px 15px;
+            border-radius: 30px;
+            font-size: 0.9rem;
+            color: var(--dark);
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: var(--gray);
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2rem;
+            }
+            .container {
+                padding: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Amsal</h1>
+        <p class="subtitle">Curriculum Vitae</p>
+    </header>
+
+    <div class="container">
+        <div class="card">
+            <h2 class="section-title">Tentang Saya</h2>
+            <p>Saya adalah seorang profesional dengan keahlian dalam komunikasi multibahasa dan keterampilan manajemen waktu yang kuat. Saya senang bermain game sebagai hobi dan selalu berusaha untuk beradaptasi dengan lingkungan baru.</p>
+        </div>
+
+        <div class="card">
+            <h2 class="section-title"><i class="fas fa-user"></i> Data Diri</h2>
+            <div class="info-grid">
+                <div class="info-item">
+                    <div class="info-icon"><i class="fas fa-user"></i></div>
+                    <div><strong>Nama:</strong> Amsal</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-icon"><i class="fas fa-home"></i></div>
+                    <div><strong>Alamat:</strong> Sektor 5</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-icon"><i class="fas fa-phone"></i></div>
+                    <div><strong>Telepon:</strong> 081581182695</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-icon"><i class="fas fa-heart"></i></div>
+                    <div><strong>Hobi:</strong> Main game</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-icon"><i class="fas fa-pray"></i></div>
+                    <div><strong>Agama:</strong> Kristen Katholik</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2 class="section-title"><i class="fas fa-tools"></i> Hard Skills</h2>
+            <div class="skills-container">
+                <div class="skill">Multilingual</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2 class="section-title"><i class="fas fa-lightbulb"></i> Soft Skills</h2>
+            <div class="skills-container">
+                <div class="skill">Manajemen Waktu</div>
+                <div class="skill">Adaptasi</div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Amsal - Curriculum Vitae</p>
+    </footer>
+
+    <script>
+        // Jika ingin menambahkan interaktivitas di masa depan
+        document.addEventListener("DOMContentLoaded", function() {
+            console.log("CV Amsal dimuat dengan sukses.");
+        });
+    </script>
+</body>
+</html>
